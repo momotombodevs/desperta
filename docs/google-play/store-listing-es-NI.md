@@ -48,7 +48,7 @@ Las capturas muestran tanto la interfaz en inglés como la pantalla de configura
 - Correo de asistencia: `hello@momotombo.dev`.
 - Sitio web: `https://desperta.momotombo.dev/`.
 - Google Play: `https://play.google.com/store/apps/details?id=dev.momotombo.desperta`.
-- Política de privacidad: `https://desperta.momotombo.dev/privacy.html`.
+- Política de privacidad: `https://desperta.momotombo.dev/privacy`.
 - Declaración pública de seguridad de datos: no se recopilan ni se comparten datos. La ficha también muestra el compromiso con la Política de Familias.
 
 ## Antes de enviar a revisión

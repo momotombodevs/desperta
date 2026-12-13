@@ -12,7 +12,7 @@
 ## Pages
 
 - [Home](https://desperta.momotombo.dev/): features, videos, plans and FAQ
-- [Privacy policy](https://desperta.momotombo.dev/privacy.html)
-- [Terms of use](https://desperta.momotombo.dev/terms.html)
-- [Support](https://desperta.momotombo.dev/support.html): soporte@momotombo.dev
+- [Privacy policy](https://desperta.momotombo.dev/privacy)
+- [Terms of use](https://desperta.momotombo.dev/terms)
+- [Support](https://desperta.momotombo.dev/support): soporte@momotombo.dev
 - [Google Play listing](https://play.google.com/store/apps/details?id=dev.momotombo.desperta)

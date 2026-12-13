@@ -77,7 +77,7 @@ it('opens Momotombo Devs in the in-app browser from settings', function () {
 
 it('configures the public Despertá privacy policy URL by default', function () {
     expect(config('services.desperta.privacy_policy_url'))
-        ->toBe('https://desperta.momotombo.dev/privacy.html');
+        ->toBe('https://desperta.momotombo.dev/privacy');
 });
 
 it('opens the configured privacy policy in the in-app browser from settings', function () {

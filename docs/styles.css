@@ -990,8 +990,8 @@ p {
 }
 
 .legal-page {
-  max-width: 780px;
-  padding-block: 4rem 6rem;
+  width: 100%;
+  padding: 4rem max(1.25rem, calc((100% - 780px) / 2)) 6rem;
 }
 
 .legal-page h1 {

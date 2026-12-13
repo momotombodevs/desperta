@@ -26,9 +26,9 @@ it('publishes canonical and social URLs on the official domain', function (strin
     expect($webPage['publisher']['@id'])->toBe('https://desperta.momotombo.dev/#organization');
 })->with([
     ['index.html', 'https://desperta.momotombo.dev/'],
-    ['privacy.html', 'https://desperta.momotombo.dev/privacy.html'],
-    ['terms.html', 'https://desperta.momotombo.dev/terms.html'],
-    ['support.html', 'https://desperta.momotombo.dev/support.html'],
+    ['privacy.html', 'https://desperta.momotombo.dev/privacy'],
+    ['terms.html', 'https://desperta.momotombo.dev/terms'],
+    ['support.html', 'https://desperta.momotombo.dev/support'],
 ]);
 
 it('links the accessible Google Play badge and application metadata to the Android listing', function () {
@@ -101,9 +101,9 @@ it('lists only the official website pages in the sitemap', function () {
 
     expect($urls)->toBe([
         'https://desperta.momotombo.dev/',
-        'https://desperta.momotombo.dev/privacy.html',
-        'https://desperta.momotombo.dev/terms.html',
-        'https://desperta.momotombo.dev/support.html',
+        'https://desperta.momotombo.dev/privacy',
+        'https://desperta.momotombo.dev/terms',
+        'https://desperta.momotombo.dev/support',
     ]);
     expect(file_get_contents(base_path('docs/robots.txt')))->toContain('Sitemap: https://desperta.momotombo.dev/sitemap.xml');
 });
