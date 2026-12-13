@@ -91,7 +91,14 @@ it('keeps local page and asset references relative and resolvable', function (st
         }
 
         expect($reference)->not->toStartWith('/');
-        expect(is_file(base_path('docs/'.parse_url($reference, PHP_URL_PATH))))->toBeTrue();
+
+        $path = parse_url($reference, PHP_URL_PATH);
+
+        if (str_ends_with($path, '/')) {
+            $path .= 'index.html';
+        }
+
+        expect(is_file(base_path('docs/'.$path)))->toBeTrue();
     }
 })->with(['index.html', 'privacy.html', 'terms.html', 'support.html']);
 
