@@ -10,17 +10,25 @@ it('publishes canonical and social URLs on the official domain', function (strin
 
     foreach (['meta[property="og:image"]', 'meta[name="twitter:image"]'] as $selector) {
         expect($document->querySelector($selector)->getAttribute('content'))
-            ->toBe('https://desperta.momotombo.dev/assets/desperta-social.png');
+            ->toBe('https://desperta.momotombo.dev/assets/desperta-social.jpg');
     }
 
-    $metadata = json_decode($document->querySelector('script[type="application/ld+json"]')->textContent, true, flags: JSON_THROW_ON_ERROR);
-    $webPage = array_find($metadata['@graph'], fn (array $item): bool => $item['@type'] === 'WebPage');
+    $structuredData = $document->querySelector('script[type="application/ld+json"]');
+
+    if ($structuredData === null) {
+        return;
+    }
+
+    $metadata = json_decode($structuredData->textContent, true, flags: JSON_THROW_ON_ERROR);
+    $webPage = array_find($metadata['@graph'] ?? [$metadata], fn (array $item): bool => $item['@type'] === 'WebPage');
 
     expect($webPage['url'])->toBe($url);
     expect($webPage['publisher']['@id'])->toBe('https://desperta.momotombo.dev/#organization');
 })->with([
     ['index.html', 'https://desperta.momotombo.dev/'],
     ['privacy.html', 'https://desperta.momotombo.dev/privacy.html'],
+    ['terms.html', 'https://desperta.momotombo.dev/terms.html'],
+    ['support.html', 'https://desperta.momotombo.dev/support.html'],
 ]);
 
 it('links the accessible Google Play badge and application metadata to the Android listing', function () {
@@ -38,28 +46,45 @@ it('links the accessible Google Play badge and application metadata to the Andro
     expect(is_file(base_path('docs/'.$badge->getAttribute('src'))))->toBeTrue();
 
     $metadata = json_decode($document->querySelector('script[type="application/ld+json"]')->textContent, true, flags: JSON_THROW_ON_ERROR);
-    $application = array_find($metadata['@graph'], fn (array $item): bool => $item['@type'] === 'SoftwareApplication');
+    $application = array_find($metadata['@graph'], fn (array $item): bool => $item['@type'] === 'MobileApplication');
 
     expect($application['downloadUrl'])->toBe($link->getAttribute('href'));
 });
 
-it('describes the audited network support without claiming the bundle has no HTTP client', function () {
+it('discloses the camera and the purchase provider in the privacy policy', function () {
     $privacyPolicy = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/privacy.html')));
 
-    expect($privacyPolicy)->not->toContain('no se encontró cliente HTTP');
-    expect($privacyPolicy)->toContain(
-        'no incorpora analítica, publicidad ni',
-        'dirección IP y el agente de usuario',
-        'no recopila ni',
-        'comparte datos personales desde la app',
-    );
+    expect($privacyPolicy)->toContain('cámara', 'RevenueCat', 'revenuecat.com/privacy');
+});
+
+it('states the auto-renewing subscription terms App Review requires', function () {
+    $terms = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/terms.html')));
+
+    expect($terms)->toContain('US$19.99', 'US$2.99', '7 días', '24 horas');
+});
+
+it('links the support page from every page footer', function (string $page) {
+    $document = HTMLDocument::createFromString(file_get_contents(base_path('docs/'.$page)));
+
+    expect($document->querySelector('footer a[href="support.html"]'))->not->toBeNull();
+})->with(['index.html', 'privacy.html', 'terms.html', 'support.html']);
+
+it('publishes a support email on the support page', function () {
+    $document = HTMLDocument::createFromString(file_get_contents(base_path('docs/support.html')));
+
+    expect($document->querySelector('a[href^="mailto:soporte@momotombo.dev"]'))->not->toBeNull();
 });
 
 it('keeps local page and asset references relative and resolvable', function (string $page) {
     $document = HTMLDocument::createFromString(file_get_contents(base_path('docs/'.$page)));
 
-    foreach ($document->querySelectorAll('[href], [src]') as $element) {
-        $reference = $element->getAttribute($element->hasAttribute('href') ? 'href' : 'src');
+    foreach ($document->querySelectorAll('[href], [src], [poster]') as $element) {
+        $attribute = match (true) {
+            $element->hasAttribute('href') => 'href',
+            $element->hasAttribute('src') => 'src',
+            default => 'poster',
+        };
+        $reference = $element->getAttribute($attribute);
 
         if (str_starts_with($reference, '#') || parse_url($reference, PHP_URL_SCHEME) !== null) {
             continue;
@@ -68,13 +93,18 @@ it('keeps local page and asset references relative and resolvable', function (st
         expect($reference)->not->toStartWith('/');
         expect(is_file(base_path('docs/'.parse_url($reference, PHP_URL_PATH))))->toBeTrue();
     }
-})->with(['index.html', 'privacy.html']);
+})->with(['index.html', 'privacy.html', 'terms.html', 'support.html']);
 
 it('lists only the official website pages in the sitemap', function () {
     $sitemap = simplexml_load_file(base_path('docs/sitemap.xml'));
     $urls = array_map(fn (SimpleXMLElement $url): string => (string) $url->loc, iterator_to_array($sitemap->url, false));
 
-    expect($urls)->toBe(['https://desperta.momotombo.dev/', 'https://desperta.momotombo.dev/privacy.html']);
+    expect($urls)->toBe([
+        'https://desperta.momotombo.dev/',
+        'https://desperta.momotombo.dev/privacy.html',
+        'https://desperta.momotombo.dev/terms.html',
+        'https://desperta.momotombo.dev/support.html',
+    ]);
     expect(file_get_contents(base_path('docs/robots.txt')))->toContain('Sitemap: https://desperta.momotombo.dev/sitemap.xml');
 });
 

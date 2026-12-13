@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /google-play/
 
 Sitemap: https://desperta.momotombo.dev/sitemap.xml

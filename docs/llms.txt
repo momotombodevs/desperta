@@ -1,0 +1,18 @@
+# Despertá
+
+> Despertá is an alarm-clock app with challenges, made by Momotombo Devs (Nicaragua). The alarm keeps ringing until you solve a challenge, so you are awake when it stops. Available on Google Play for Android; the iPhone version is coming soon to the App Store. Spanish and English.
+
+## Key facts
+
+- Free: unlimited alarms; trivia, memory, number-sequence and math challenges; streak, levels, achievements, morning routine, bedtime reminder and widgets.
+- Despertá Plus (subscription): scan-a-code, squats and push-ups challenges (camera, processed on the device), and strict mode ("Are you still awake?" check, chained challenges, hiding the emergency exit). Annual US$19.99 with a 7-day free trial, or monthly US$2.99.
+- Emergency exit: hold for 5 seconds to stop the alarm without the challenge; that day counts as missed.
+- No account, no ads, no analytics. Alarm data stays on the phone. Purchases go through Apple or Google and RevenueCat.
+
+## Pages
+
+- [Home](https://desperta.momotombo.dev/): features, videos, plans and FAQ
+- [Privacy policy](https://desperta.momotombo.dev/privacy.html)
+- [Terms of use](https://desperta.momotombo.dev/terms.html)
+- [Support](https://desperta.momotombo.dev/support.html): soporte@momotombo.dev
+- [Google Play listing](https://play.google.com/store/apps/details?id=dev.momotombo.desperta)

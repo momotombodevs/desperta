@@ -1,7 +1,7 @@
 {
   "name": "Despertá",
   "short_name": "Despertá",
-  "description": "Alarma con reto y seguimiento local de hábitos.",
+  "description": "Alarma con reto: no se apaga hasta que resolvés un reto.",
   "lang": "es-NI",
   "start_url": "/",
   "scope": "/",
@@ -19,7 +19,19 @@
       "purpose": "any"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#0a1238",
   "background_color": "#ffffff",
-  "display": "standalone"
+  "display": "standalone",
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=dev.momotombo.desperta",
+      "id": "dev.momotombo.desperta"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/id6846620591"
+    }
+  ],
+  "prefer_related_applications": true
 }

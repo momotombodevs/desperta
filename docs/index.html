@@ -2,13 +2,16 @@
 <html lang="es-NI">
     <head>
         <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1"
+        />
         <meta
             name="description"
-            content="Despertá es una alarma con reto para empezar el día con atención: configurá tu hora, respondé 3 de 3 y seguí tus hábitos de forma local."
+            content="Alarma con reto para Android, pronto en iPhone: no se apaga hasta que resolvés trivia, memoria, secuencias o cálculo. Gratis, sin cuenta ni anuncios."
         />
         <meta name="robots" content="index,follow" />
-        <meta name="theme-color" content="#ffffff" />
+        <meta name="theme-color" content="#0a1238" />
         <link rel="canonical" href="https://desperta.momotombo.dev/" />
         <link
             rel="preload"
@@ -32,19 +35,24 @@
         />
         <link rel="manifest" href="site.webmanifest" />
         <meta name="apple-mobile-web-app-title" content="Despertá" />
+        <meta name="apple-itunes-app" content="app-id=6846620591" />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="es_NI" />
-        <meta property="og:title" content="Despertá · Una alarma con reto" />
+        <meta property="og:site_name" content="Despertá" />
+        <meta
+            property="og:title"
+            content="Despertá: la alarma con reto que no se apaga hasta que despertás"
+        />
         <meta
             property="og:description"
-            content="Una alarma con propósito para empezar la mañana con atención y construir hábitos."
+            content="Para apagarla tenés que resolver un reto. Gratis, sin cuenta, sin anuncios y con tus datos en tu teléfono."
         />
         <meta property="og:url" content="https://desperta.momotombo.dev/" />
         <meta
             property="og:image"
-            content="https://desperta.momotombo.dev/assets/desperta-social.png"
+            content="https://desperta.momotombo.dev/assets/desperta-social.jpg"
         />
-        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:type" content="image/jpeg" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta
@@ -52,20 +60,23 @@
             content="Despertá · Una alarma con reto. Logo de la app y desperta.momotombo.dev."
         />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Despertá · Una alarma con reto" />
+        <meta
+            name="twitter:title"
+            content="Despertá: la alarma con reto que no se apaga hasta que despertás"
+        />
         <meta
             name="twitter:description"
-            content="Empezá el día con atención: una alarma, tres respuestas y hábitos locales."
+            content="Para apagarla tenés que resolver un reto. Gratis, sin cuenta, sin anuncios y con tus datos en tu teléfono."
         />
         <meta
             name="twitter:image"
-            content="https://desperta.momotombo.dev/assets/desperta-social.png"
+            content="https://desperta.momotombo.dev/assets/desperta-social.jpg"
         />
         <meta
             name="twitter:image:alt"
             content="Despertá · Una alarma con reto. Logo de la app y desperta.momotombo.dev."
         />
-        <title>Despertá · Alarma con reto y hábitos locales</title>
+        <title>Despertá: alarma con reto que no se apaga hasta que despertás</title>
         <script>
             document.documentElement.classList.add("has-js");
         </script>
@@ -79,95 +90,62 @@
                         "@id": "https://desperta.momotombo.dev/#organization",
                         "name": "Momotombo Devs",
                         "url": "https://momotombo.dev/",
-                        "email": "hello@momotombo.dev"
+                        "email": "soporte@momotombo.dev",
+                        "logo": "https://desperta.momotombo.dev/assets/isotipo.svg"
                     },
                     {
                         "@type": "WebPage",
                         "@id": "https://desperta.momotombo.dev/#webpage",
                         "url": "https://desperta.momotombo.dev/",
-                        "name": "Despertá · Alarma con reto y hábitos locales",
-                        "description": "Despertá es una alarma con reto para empezar el día con atención y seguir hábitos de forma local.",
+                        "name": "Despertá: alarma con reto que no se apaga hasta que despertás",
                         "inLanguage": "es-NI",
+                        "isPartOf": {
+                            "@type": "WebSite",
+                            "name": "Despertá",
+                            "url": "https://desperta.momotombo.dev/"
+                        },
+                        "mainEntity": {
+                            "@id": "https://desperta.momotombo.dev/#application"
+                        },
                         "publisher": {
                             "@id": "https://desperta.momotombo.dev/#organization"
                         }
                     },
                     {
-                        "@type": "SoftwareApplication",
+                        "@type": "MobileApplication",
                         "@id": "https://desperta.momotombo.dev/#application",
                         "name": "Despertá",
-                        "description": "Una alarma con reto para empezar el día con atención y seguir hábitos de forma local.",
-                        "downloadUrl": "https://play.google.com/store/apps/details?id=dev.momotombo.desperta",
+                        "alternateName": "Desperta",
+                        "description": "App de alarma con reto: suena hasta que resolvés trivia, memoria, secuencias, cálculo, escanear un código, sentadillas o flexiones. Incluye racha, logros, rutina de mañana y modo estricto.",
                         "operatingSystem": "Android",
-                        "applicationCategory": "UtilitiesApplication",
+                        "applicationCategory": "LifestyleApplication",
                         "applicationSubCategory": "Alarm Clock",
-                        "featureList": [
-                            "Configuración de alarmas por hora y días específicos",
-                            "Reto de tres preguntas para terminar la alarma",
-                            "Posponer vuelve a programar la alarma",
-                            "Historial local de ejecuciones recientes"
+                        "downloadUrl": "https://play.google.com/store/apps/details?id=dev.momotombo.desperta",
+                        "installUrl": "https://play.google.com/store/apps/details?id=dev.momotombo.desperta",
+                        "image": "https://desperta.momotombo.dev/assets/desperta-social.jpg",
+                        "screenshot": [
+                            "https://desperta.momotombo.dev/assets/screens/home.webp",
+                            "https://desperta.momotombo.dev/assets/screens/editor.webp",
+                            "https://desperta.momotombo.dev/assets/screens/paywall.webp"
                         ],
-                        "inLanguage": "es-NI",
+                        "offers": {
+                            "@type": "Offer",
+                            "price": "0",
+                            "priceCurrency": "USD"
+                        },
+                        "featureList": [
+                            "Siete tipos de reto para apagar la alarma",
+                            "Salida de emergencia de 5 segundos",
+                            "Modo estricto con revisión de que seguís despierto",
+                            "Racha, niveles, logros y rutina de la mañana",
+                            "Recordatorio para ir a dormir",
+                            "Widgets de próxima alarma y racha"
+                        ],
+                        "inLanguage": ["es", "en"],
                         "publisher": {
                             "@id": "https://desperta.momotombo.dev/#organization"
                         },
                         "url": "https://desperta.momotombo.dev/"
-                    },
-                    {
-                        "@type": "FAQPage",
-                        "@id": "https://desperta.momotombo.dev/#preguntas",
-                        "url": "https://desperta.momotombo.dev/#preguntas",
-                        "inLanguage": "es-NI",
-                        "mainEntity": [
-                            {
-                                "@type": "Question",
-                                "name": "¿Cómo funciona la alarma?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "Elegís una hora y los días en que querés activarla. Cuando suena, Despertá abre un reto de tres preguntas para terminar la alarma."
-                                }
-                            },
-                            {
-                                "@type": "Question",
-                                "name": "¿Qué pasa si respondo mal una pregunta?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "La alarma sigue activa. Podés intentar una nueva serie hasta completar correctamente las tres respuestas."
-                                }
-                            },
-                            {
-                                "@type": "Question",
-                                "name": "¿Qué es posponer?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "Posponer vuelve a programar la alarma para más tarde. Esa ejecución se registra de forma distinta en tu progreso local."
-                                }
-                            },
-                            {
-                                "@type": "Question",
-                                "name": "¿Puedo elegir qué días se activa?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "Sí. Podés configurar una alarma para días específicos o usarla una sola vez."
-                                }
-                            },
-                            {
-                                "@type": "Question",
-                                "name": "¿Cómo funciona el historial de 7 días?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "El historial muestra tus ejecuciones recientes para ayudarte a identificar cómo van tus mañanas y tu racha."
-                                }
-                            },
-                            {
-                                "@type": "Question",
-                                "name": "¿Necesito una cuenta o conexión a internet?",
-                                "acceptedAnswer": {
-                                    "@type": "Answer",
-                                    "text": "No. La versión actual de Despertá no requiere una cuenta y guarda tus alarmas, preferencias e historial localmente en tu dispositivo."
-                                }
-                            }
-                        ]
                     }
                 ]
             }
@@ -180,12 +158,12 @@
                 <a class="brand" href="#inicio" aria-label="Despertá, inicio">
                     <img
                         src="assets/desperta-mark.svg"
-                        width="46"
-                        height="46"
+                        width="40"
+                        height="40"
                         alt=""
                         aria-hidden="true"
                     />
-                    <span>Despertá</span>
+                    <span translate="no">Despertá</span>
                 </a>
                 <button
                     class="menu-button"
@@ -196,98 +174,289 @@
                     Menú
                 </button>
                 <nav id="site-navigation" aria-label="Principal">
-                    <a href="#como-funciona">Cómo funciona</a>
+                    <a href="#videos">Videos</a>
+                    <a href="#retos">Retos</a>
+                    <a href="#modo-estricto">Modo estricto</a>
                     <a href="#habitos">Hábitos</a>
+                    <a href="#plus">Plus</a>
                     <a href="#preguntas">Preguntas</a>
-                    <a
-                        class="nav-download"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        href="https://play.google.com/store/apps/details?id=dev.momotombo.desperta"
-                        >Descargar</a
-                    >
+                    <a class="nav-download" href="#descargar">Descargar</a>
                 </nav>
             </div>
         </header>
 
         <main id="contenido">
-            <section
-                id="inicio"
-                class="hero shell"
-                aria-labelledby="hero-title"
-            >
-                <div class="hero-copy reveal">
-                    <h1 id="hero-title">No es solo<br />una alarma.</h1>
-                    <p class="hero-lede">
-                        Es tu primer momento<br />de atención.
-                    </p>
-                    <p class="hero-body">
-                        Programá tu hora, completá un reto de 3 preguntas y
-                        revisá tu progreso. Sin cuenta: tus alarmas y hábitos se
-                        guardan localmente en tu dispositivo.
-                    </p>
-                    <a
-                        class="play-store-link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        href="https://play.google.com/store/apps/details?id=dev.momotombo.desperta"
-                    >
-                        <img
-                            src="assets/google-play-2.svg"
-                            width="216"
-                            height="62"
-                            alt="Descargá Despertá en Google Play"
-                        />
-                    </a>
+            <section id="inicio" class="hero night" aria-labelledby="hero-title">
+                <div class="stars" aria-hidden="true"></div>
+                <div class="shell hero-grid">
+                    <div class="hero-copy">
+                        <h1 id="hero-title">Sin reto, no hay silencio.</h1>
+                        <p class="hero-body">
+                            <strong translate="no">Despertá</strong> es una
+                            alarma con reto: suena hasta que resolvés trivia,
+                            memoria, secuencias o cálculo. Con Plus también
+                            escaneás un código lejos de tu cama o hacés
+                            sentadillas. Cuando la apagás, ya estás despierto.
+                        </p>
+                        <div class="store-row">
+                            <a
+                                class="play-store-link"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                href="https://play.google.com/store/apps/details?id=dev.momotombo.desperta"
+                            >
+                                <img
+                                    src="assets/google-play-2.svg"
+                                    width="200"
+                                    height="58"
+                                    alt="Descargá Despertá en Google Play"
+                                />
+                            </a>
+                            <p class="soon-pill">Muy pronto en el App Store</p>
+                        </div>
+                        <p class="hero-note">
+                            Gratis para Android, pronto en iPhone. Sin cuenta,
+                            sin anuncios y con tus datos en tu teléfono.
+                        </p>
+                    </div>
+                    <div class="hero-visual">
+                        <figure class="phone">
+                            <img
+                                src="assets/screens/home.webp"
+                                width="990"
+                                height="2151"
+                                alt="Pantalla de inicio de Despertá: una nube dormida pregunta «¿A qué hora te despierto?» y un botón naranja dice «Crear alarma»."
+                                fetchpriority="high"
+                            />
+                        </figure>
+                    </div>
                 </div>
-                <div class="hero-mark reveal" aria-hidden="true">
-                    <img
-                        src="assets/desperta-mark.svg"
-                        width="360"
-                        height="360"
-                        alt=""
-                        fetchpriority="high"
-                    />
+            </section>
+
+            <section
+                id="videos"
+                class="videos day"
+                aria-labelledby="videos-title"
+            >
+                <div class="shell">
+                    <h2 id="videos-title" class="reveal">Mirala en acción</h2>
+                    <p class="videos-lede reveal">
+                        Grabado en la app real, en un iPhone.
+                    </p>
+                    <ul class="video-grid" role="list">
+                        <li class="reveal">
+                            <figure class="phone video-phone">
+                                <video
+                                    src="assets/videos/crear-alarma.mp4"
+                                    poster="assets/videos/crear-alarma.webp"
+                                    width="540"
+                                    height="1174"
+                                    muted
+                                    loop
+                                    playsinline
+                                    preload="none"
+                                    data-autoplay
+                                    aria-label="Video: se crea una alarma a las 7:31, se agregan sábado y domingo y se eligen los retos de trivia, memoria, secuencias y cálculo."
+                                ></video>
+                            </figure>
+                            <h3>Creá tu alarma</h3>
+                            <p>Hora, días y los retos que la apagan.</p>
+                        </li>
+                        <li class="reveal">
+                            <figure class="phone video-phone">
+                                <video
+                                    src="assets/videos/progreso.mp4"
+                                    poster="assets/videos/progreso.webp"
+                                    width="540"
+                                    height="1174"
+                                    muted
+                                    loop
+                                    playsinline
+                                    preload="none"
+                                    data-autoplay
+                                    aria-label="Video: recorrido por Hábitos, con el calendario de racha, y por Progreso, con el nivel y los logros."
+                                ></video>
+                            </figure>
+                            <h3>Seguí tu racha</h3>
+                            <p>Calendario, nivel y logros por desbloquear.</p>
+                        </li>
+                        <li class="reveal">
+                            <figure class="phone video-phone">
+                                <video
+                                    src="assets/videos/plus.mp4"
+                                    poster="assets/videos/plus.webp"
+                                    width="540"
+                                    height="1174"
+                                    muted
+                                    loop
+                                    playsinline
+                                    preload="none"
+                                    data-autoplay
+                                    aria-label="Video: desde Ajustes se abre Despertá Plus y se comparan el plan anual con 7 días gratis y el mensual."
+                                ></video>
+                            </figure>
+                            <h3>Probá Plus</h3>
+                            <p>7 días gratis en el plan anual.</p>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
             <section
                 id="como-funciona"
-                class="how-it-works"
+                class="how shell"
                 aria-labelledby="how-title"
             >
-                <div class="shell">
-                    <p id="how-title" class="section-label light">
-                        Cómo funciona
-                    </p>
-                    <div class="steps">
-                        <article class="step reveal">
-                            <p class="step-number">1.</p>
-                            <h2>Elegí<br />tu hora.</h2>
-                            <p>
-                                Configurá tu alarma con repetición diaria.
-                                Personalizá el sonido, la vibración y los días
-                                que querés activarla.
-                            </p>
-                        </article>
-                        <article class="step step-challenge reveal">
-                            <p class="step-number">2.</p>
-                            <h2>Respondé<br />3 de 3.</h2>
-                            <p class="score">3/3</p>
-                            <p>
-                                La alarma no se apaga hasta que respondés
-                                correctamente tres preguntas de una serie.
-                            </p>
-                        </article>
-                        <article class="step reveal">
-                            <p class="step-number">3.</p>
-                            <h2>Volvé a tu<br />progreso.</h2>
-                            <p>
-                                Si activás posponer, la alarma sonará nuevamente
-                                más tarde. Cada día cuenta para tu hábito.
-                            </p>
-                        </article>
+                <h2 id="how-title">Cómo funciona la alarma con reto</h2>
+                <ol class="steps" role="list">
+                    <li class="step reveal">
+                        <span class="step-number" aria-hidden="true">1</span>
+                        <h3>Elegí la hora y el reto.</h3>
+                        <p>
+                            Programá tu alarma para los días que querás y elegí
+                            uno o varios retos. Si elegís varios, cada mañana
+                            toca uno distinto.
+                        </p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-number" aria-hidden="true">2</span>
+                        <h3>Suena hasta que cumplís.</h3>
+                        <p>
+                            Sigue sonando hasta que acertás tres respuestas,
+                            escaneás tu código o terminás tus repeticiones.
+                            Podés posponerla si lo permitiste.
+                        </p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step-number" aria-hidden="true">3</span>
+                        <h3>Sumá a tu racha.</h3>
+                        <p>
+                            Cada mañana cuenta: ganás experiencia, subís de
+                            nivel y desbloqueás logros. Posponer o usar la
+                            salida de emergencia también queda registrado.
+                        </p>
+                    </li>
+                </ol>
+            </section>
+
+            <section id="retos" class="challenges day" aria-labelledby="challenges-title">
+                <div class="shell split">
+                    <div class="split-copy">
+                        <h2 id="challenges-title" class="reveal">
+                            Siete retos para apagar la alarma
+                        </h2>
+                        <p class="reveal">
+                            Trivia, memoria, secuencias y cálculo son gratis.
+                            Código, sentadillas y flexiones vienen con Plus y
+                            usan la cámara: todo se procesa en tu teléfono y no
+                            se graba ni se envía ninguna imagen.
+                        </p>
+                        <dl class="challenge-list reveal">
+                            <div>
+                                <dt>Trivia</dt>
+                                <dd>Once temas, desde Nicaragua hasta el espacio.</dd>
+                            </div>
+                            <div>
+                                <dt>Memoria</dt>
+                                <dd>Memorizá los números y decí cuál iba dónde.</dd>
+                            </div>
+                            <div>
+                                <dt>Secuencias</dt>
+                                <dd>Encontrá el número que sigue.</dd>
+                            </div>
+                            <div>
+                                <dt>Cálculo</dt>
+                                <dd>Operaciones para arrancar la cabeza.</dd>
+                            </div>
+                            <div>
+                                <dt>Código <span class="plus-chip">Plus</span></dt>
+                                <dd>Escaneá algo que dejaste lejos de tu cama.</dd>
+                            </div>
+                            <div>
+                                <dt>Sentadillas <span class="plus-chip">Plus</span></dt>
+                                <dd>La cámara cuenta tus repeticiones.</dd>
+                            </div>
+                            <div>
+                                <dt>Flexiones <span class="plus-chip">Plus</span></dt>
+                                <dd>De costado a la cámara, hasta completarlas.</dd>
+                            </div>
+                        </dl>
                     </div>
+                    <figure class="phone reveal">
+                        <img
+                            src="assets/screens/editor.webp"
+                            width="990"
+                            height="2151"
+                            loading="lazy"
+                            alt="Editor de alarma de Despertá: hora 6:30 a. m. de lunes a viernes y los retos Trivia, Memoria, Secuencias, Cálculo, Código, Sentadillas y Flexiones."
+                        />
+                    </figure>
+                </div>
+            </section>
+
+            <section
+                id="salida"
+                class="exit shell"
+                aria-labelledby="exit-title"
+            >
+                <div class="exit-card reveal">
+                    <div class="exit-copy">
+                        <h2 id="exit-title">Siempre hay una salida.</h2>
+                        <p>
+                            Si de verdad la necesitás, mantené 5&nbsp;segundos
+                            la salida de emergencia y la alarma se apaga sin el
+                            reto. Ese día cuenta como no completado, para que no
+                            se vuelva costumbre.
+                        </p>
+                        <p class="hold-status" data-hold-status aria-live="polite">
+                            Probala: mantené presionado el círculo.
+                        </p>
+                    </div>
+                    <button class="hold-ring" type="button" data-hold-button>
+                        <span class="hold-label">Mantené 5&nbsp;s</span>
+                    </button>
+                </div>
+            </section>
+
+            <section
+                id="modo-estricto"
+                class="strict night"
+                aria-labelledby="strict-title"
+            >
+                <div class="stars" aria-hidden="true"></div>
+                <div class="shell strict-inner">
+                    <div class="reveal">
+                        <p class="tag">Despertá Plus</p>
+                        <h2 id="strict-title">
+                            Modo estricto, para cuando sabés que vas a hacer
+                            trampa.
+                        </h2>
+                    </div>
+                    <ul class="strict-list" role="list">
+                        <li class="reveal">
+                            <h3>¿Seguís despierto?</h3>
+                            <p>
+                                Un rato después de apagarla, Despertá te
+                                pregunta. Si no respondés a tiempo, vuelve a
+                                sonar con el reto.
+                            </p>
+                        </li>
+                        <li class="reveal">
+                            <h3>Retos seguidos</h3>
+                            <p>
+                                Elegí cuántos retos hay que pasar antes de que
+                                se apague.
+                            </p>
+                        </li>
+                        <li class="reveal">
+                            <h3>Sin salida de emergencia</h3>
+                            <p>
+                                Escondela y solo vas a poder apagarla con el
+                                reto. Pensalo bien si tenés turnos o niños
+                                pequeños.
+                            </p>
+                        </li>
+                    </ul>
                 </div>
             </section>
 
@@ -296,148 +465,354 @@
                 class="habits shell"
                 aria-labelledby="habits-title"
             >
-                <div class="habits-copy reveal">
-                    <p class="section-label">Hábitos</p>
-                    <h2 id="habits-title">Tus mañanas,<br />con intención.</h2>
+                <div class="habits-head reveal">
+                    <h2 id="habits-title">Racha, niveles y rutina de la mañana</h2>
                     <p>
-                        Construí el hábito de empezar cada día con atención y
-                        constancia.
-                    </p>
-                    <p>
-                        Revisá tu historial de los últimos 7 días y mantené tu
-                        racha.
+                        Despertá no termina cuando apagás la alarma. Te ayuda a
+                        sostener el hábito antes, durante y después.
                     </p>
                 </div>
-                <div
-                    class="habit-visual reveal"
-                    aria-label="Ejemplo de siete días de hábito"
-                >
-                    <div class="days" aria-hidden="true">
-                        <span>Lun</span><span>Mar</span><span>Mié</span
-                        ><span>Jue</span><span>Vie</span><span>Sáb</span
-                        ><span>Dom</span>
-                    </div>
-                    <div class="habit-line" aria-hidden="true">
-                        <i class="done"></i><i class="done"></i
-                        ><i class="snoozed"></i><i class="done"></i
-                        ><i class="snoozed"></i><i class="pending"></i
-                        ><i class="done"></i>
-                    </div>
-                    <ul class="legend">
-                        <li>
-                            <span class="legend-dot done"></span>Día completado:
-                            respondiste 3 de 3.
+                <div class="habit-layout">
+                    <article class="streak-card reveal">
+                        <p class="streak-number" aria-hidden="true">12</p>
+                        <p class="streak-caption" aria-hidden="true">días de racha</p>
+                        <div class="habit-line" aria-hidden="true">
+                            <i class="done"></i><i class="done"></i
+                            ><i class="snoozed"></i><i class="done"></i
+                            ><i class="done"></i><i class="missed"></i
+                            ><i class="done"></i>
+                        </div>
+                        <ul class="legend" role="list">
+                            <li><i class="done" aria-hidden="true"></i>A tiempo</li>
+                            <li><i class="snoozed" aria-hidden="true"></i>Con posposiciones</li>
+                            <li><i class="missed" aria-hidden="true"></i>No completada</li>
+                        </ul>
+                        <h3>Racha y protector</h3>
+                        <p>
+                            Mirá tus días seguidos en el calendario. Si fallás
+                            un día, el protector de racha te cubre una vez y se
+                            recarga.
+                        </p>
+                    </article>
+                    <ul class="habit-rows" role="list">
+                        <li class="reveal">
+                            <h3>Niveles y logros</h3>
+                            <p>
+                                De Dormilón a Leyenda del alba. Ganá
+                                experiencia cada mañana y desbloqueá logros
+                                como «Semana de fuego» o «Rayo».
+                            </p>
                         </li>
-                        <li>
-                            <span class="legend-dot snoozed"></span>Día
-                            completado: con posponer.
+                        <li class="reveal">
+                            <h3>Rutina de mañana</h3>
+                            <p>
+                                Armá tu lista: tomar agua, tender la cama,
+                                estirarte. Despertá te la muestra al
+                                levantarte.
+                            </p>
                         </li>
-                        <li>
-                            <span class="legend-dot pending"></span>Día sin
-                            completar.
+                        <li class="reveal">
+                            <h3>Hora de dormir</h3>
+                            <p>
+                                Un recordatorio por la noche te dice cuánto vas
+                                a dormir y a qué hora suena la alarma.
+                            </p>
+                        </li>
+                        <li class="reveal">
+                            <h3>Pregunta del día</h3>
+                            <p>
+                                Una pregunta nueva cada día para sumar
+                                experiencia sin esperar a la alarma.
+                            </p>
+                        </li>
+                        <li class="reveal">
+                            <h3>Widgets</h3>
+                            <p>
+                                Tu próxima alarma, tu racha y cuánto tardás en
+                                apagarla, en la pantalla de inicio y de bloqueo.
+                            </p>
                         </li>
                     </ul>
                 </div>
             </section>
 
             <section
-                id="preguntas"
-                class="faq shell"
-                aria-labelledby="faq-title"
+                id="comparacion"
+                class="compare shell"
+                aria-labelledby="compare-title"
             >
-                <h2 id="faq-title">Preguntas frecuentes</h2>
-                <details class="reveal">
-                    <summary>¿Cómo funciona la alarma?</summary>
-                    <p>
-                        Elegís una hora y los días en que querés activarla.
-                        Cuando suena, Despertá abre un reto de tres preguntas
-                        para terminar la alarma.
-                    </p>
-                </details>
-                <details class="reveal">
-                    <summary>¿Qué pasa si respondo mal una pregunta?</summary>
-                    <p>
-                        La alarma sigue activa. Podés intentar una nueva serie
-                        hasta completar correctamente las tres respuestas.
-                    </p>
-                </details>
-                <details class="reveal">
-                    <summary>¿Qué es posponer?</summary>
-                    <p>
-                        Posponer vuelve a programar la alarma para más tarde.
-                        Esa ejecución se registra de forma distinta en tu
-                        progreso local.
-                    </p>
-                </details>
-                <details class="reveal">
-                    <summary>¿Puedo elegir qué días se activa?</summary>
-                    <p>
-                        Sí. Podés configurar una alarma para días específicos o
-                        usarla una sola vez.
-                    </p>
-                </details>
-                <details class="reveal">
-                    <summary>¿Cómo funciona el historial de 7 días?</summary>
-                    <p>
-                        El historial muestra tus ejecuciones recientes para
-                        ayudarte a identificar cómo van tus mañanas y tu racha.
-                    </p>
-                </details>
-                <details class="reveal">
-                    <summary>¿Necesito una cuenta o conexión a internet?</summary>
-                    <p>
-                        No. La versión actual de Despertá no requiere una cuenta
-                        y guarda tus alarmas, preferencias e historial localmente
-                        en tu dispositivo.
-                    </p>
-                </details>
+                <h2 id="compare-title" class="reveal">
+                    Despertá frente a una alarma normal
+                </h2>
+                <div class="table-scroll reveal">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th scope="col"><span class="visually-hidden">Aspecto</span></th>
+                                <th scope="col">Alarma normal</th>
+                                <th scope="col" translate="no">Despertá</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Para apagarla</th>
+                                <td>Un toque</td>
+                                <td>Resolvés un reto</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Volver a dormirte</th>
+                                <td>Fácil</td>
+                                <td>El modo estricto te pregunta si seguís despierto</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Si de verdad la necesitás apagar</th>
+                                <td>Un toque</td>
+                                <td>Mantené 5&nbsp;segundos, y ese día no cuenta</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Seguimiento</th>
+                                <td>Ninguno</td>
+                                <td>Racha, niveles, logros e historial</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Tus datos</th>
+                                <td>Depende de la app</td>
+                                <td>Solo en tu teléfono, sin cuenta</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
             </section>
 
-            <section class="download" aria-labelledby="download-title">
-                <div class="shell download-inner">
-                    <div>
-                        <h2 id="download-title">Mañana empieza esta noche.</h2>
+            <section id="plus" class="plus" aria-labelledby="plus-title">
+                <div class="shell split reverse">
+                    <figure class="phone reveal">
+                        <img
+                            src="assets/screens/paywall.webp"
+                            width="990"
+                            height="2151"
+                            loading="lazy"
+                            alt="Pantalla de Despertá Plus: incluye escanear un código, sentadillas, flexiones y modo estricto; plan anual de US$19.99 con 7 días gratis o mensual de US$2.99."
+                        />
+                    </figure>
+                    <div class="split-copy reveal">
+                        <h2 id="plus-title">
+                            <span translate="no">Despertá Plus</span>:
+                            levantate a la primera.
+                        </h2>
                         <p>
-                            Dejá lista tu alarma y empezá el día prestando
-                            atención desde el primer minuto.
+                            La alarma, cuatro retos y todos tus hábitos son
+                            gratis. Plus suma los retos de código, sentadillas
+                            y flexiones, y el modo estricto.
+                        </p>
+                        <ul class="plans" role="list">
+                            <li class="plan featured">
+                                <p class="plan-badge">7&nbsp;días gratis</p>
+                                <h3>Anual</h3>
+                                <p class="plan-price">US$19.99<span>/año</span></p>
+                                <p>Equivale a US$1.66 al mes.</p>
+                            </li>
+                            <li class="plan">
+                                <h3>Mensual</h3>
+                                <p class="plan-price">US$2.99<span>/mes</span></p>
+                                <p>Sin prueba gratis.</p>
+                            </li>
+                        </ul>
+                        <p class="fine-print">
+                            Precios de referencia en dólares; tu tienda te
+                            muestra el precio final en tu moneda. La suscripción
+                            se renueva sola hasta que la cancelés en los ajustes
+                            de tu cuenta de Apple o Google, al menos 24 horas
+                            antes de que termine el período. Si cancelás durante
+                            la prueba, no pagás nada. Consultá los
+                            <a href="terms.html">Términos de uso</a>.
                         </p>
                     </div>
-                    <a
-                        class="play-store-link"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        href="https://play.google.com/store/apps/details?id=dev.momotombo.desperta"
-                    >
-                        <img
-                            src="assets/google-play-2.svg"
-                            width="216"
-                            height="62"
-                            loading="lazy"
-                            alt="Descargá Despertá en Google Play"
-                        />
-                    </a>
+                </div>
+            </section>
+
+            <section
+                id="privacidad-resumen"
+                class="privacy-strip shell"
+                aria-labelledby="privacy-title"
+            >
+                <h2 id="privacy-title" class="reveal">Tus mañanas son tuyas.</h2>
+                <ul class="privacy-points" role="list">
+                    <li class="reveal">
+                        <h3>Sin cuenta</h3>
+                        <p>No te pedimos correo, nombre ni contraseña.</p>
+                    </li>
+                    <li class="reveal">
+                        <h3>En tu teléfono</h3>
+                        <p>
+                            Alarmas, historial, racha y rutina se guardan solo
+                            en tu dispositivo.
+                        </p>
+                    </li>
+                    <li class="reveal">
+                        <h3>Sin anuncios ni rastreo</h3>
+                        <p>
+                            No hay publicidad ni analítica. La cámara se procesa
+                            en tu teléfono.
+                        </p>
+                    </li>
+                </ul>
+                <a class="text-cta" href="privacy.html"
+                    >Leer la política de privacidad
+                    <span aria-hidden="true">→</span></a
+                >
+            </section>
+
+            <section id="preguntas" class="faq-band day" aria-labelledby="faq-title">
+                <div class="faq shell">
+                    <h2 id="faq-title">Preguntas frecuentes</h2>
+                    <details class="reveal">
+                        <summary>¿Qué es Despertá?</summary>
+                        <p>
+                            Despertá es una app de alarma con reto hecha por
+                            Momotombo Devs. La alarma sigue sonando hasta que
+                            resolvés un reto, así que cuando la apagás ya estás
+                            despierto. Además lleva tu racha, tus logros y tu
+                            rutina de la mañana.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Es gratis?</summary>
+                        <p>
+                            Sí. La alarma, los retos de trivia, memoria,
+                            secuencias y cálculo, la racha, los logros y la
+                            rutina de la mañana son gratis. Los retos de código,
+                            sentadillas y flexiones y el modo estricto vienen
+                            con Despertá Plus.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Funciona en iPhone?</summary>
+                        <p>
+                            Hoy está en Google Play para Android. La versión de
+                            iPhone llega muy pronto al App Store.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Suena con el teléfono bloqueado o en silencio?</summary>
+                        <p>
+                            Sí. En iPhone, Despertá usa las alarmas del sistema
+                            (AlarmKit), que suenan con el teléfono bloqueado y en
+                            modo silencio. En Android, aceptá los permisos de
+                            notificaciones, pantalla completa y batería sin
+                            restricciones que la app te pide al empezar.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Cómo se apaga una alarma con sentadillas?</summary>
+                        <p>
+                            Con Despertá Plus, apoyá el teléfono a la altura de la cintura, a unos
+                            2&nbsp;metros y con la pantalla hacia vos. La cámara
+                            detecta tu postura y cuenta cada sentadilla; al
+                            completar las repeticiones, la alarma se apaga.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Qué pasa si respondo mal?</summary>
+                        <p>
+                            La alarma sigue sonando y te toca otra pregunta. Se
+                            apaga cuando llegás a los aciertos que pide el reto.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Y si de verdad necesito apagarla ya?</summary>
+                        <p>
+                            Mantené 5&nbsp;segundos la salida de emergencia. Se
+                            apaga sin el reto y ese día cuenta como no
+                            completado. Si activás el modo estricto podés
+                            esconderla.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿La cámara graba o envía imágenes?</summary>
+                        <p>
+                            No. Para escanear tu código o contar tus ejercicios,
+                            las imágenes se analizan en el momento dentro de tu
+                            teléfono y se descartan. Despertá no las guarda ni
+                            las envía.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Necesito una cuenta o internet?</summary>
+                        <p>
+                            No. Las alarmas y los retos funcionan sin conexión.
+                            Solo se usa internet para ver los planes de Plus,
+                            comprarlos o restaurarlos.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿Cómo cancelo Despertá Plus?</summary>
+                        <p>
+                            Desde los ajustes de suscripciones de tu cuenta de
+                            Apple o de Google Play. Si cancelás antes de que
+                            termine la prueba de 7&nbsp;días, no se te cobra.
+                            Para cambiar de teléfono, usá «Restaurar compras» en
+                            la app.
+                        </p>
+                    </details>
+                    <details class="reveal">
+                        <summary>¿En qué idiomas está?</summary>
+                        <p>En español y en inglés.</p>
+                    </details>
+                </div>
+            </section>
+
+            <section id="descargar" class="download night" aria-labelledby="download-title">
+                <div class="stars" aria-hidden="true"></div>
+                <div class="shell download-inner">
+                    <img
+                        class="download-cloud"
+                        src="assets/cloud.svg"
+                        width="180"
+                        height="118"
+                        loading="lazy"
+                        alt=""
+                        aria-hidden="true"
+                    />
+                    <h2 id="download-title">Mañana empieza esta noche.</h2>
+                    <p class="download-lede">Dejá lista tu alarma antes de dormir.</p>
+                    <div class="store-row">
+                        <a
+                            class="play-store-link"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            href="https://play.google.com/store/apps/details?id=dev.momotombo.desperta"
+                        >
+                            <img
+                                src="assets/google-play-2.svg"
+                                width="200"
+                                height="58"
+                                loading="lazy"
+                                alt="Descargá Despertá en Google Play"
+                            />
+                        </a>
+                        <p class="soon-pill">Muy pronto en el App Store</p>
+                    </div>
                 </div>
             </section>
         </main>
 
-        <footer id="privacidad" class="site-footer">
+        <footer class="site-footer">
             <div class="shell footer-content">
-                <div class="footer-privacy">
-                    <p class="section-label">Privacidad</p>
-                    <p>Conocé cómo funciona Despertá y qué datos utiliza.</p>
-                    <a class="text-cta blue" href="privacy.html"
-                        >Política de privacidad
-                        <span aria-hidden="true">→</span></a
-                    >
-                </div>
+                <nav class="footer-links" aria-label="Legal y soporte">
+                    <a href="privacy.html">Privacidad</a>
+                    <a href="terms.html">Términos de uso</a>
+                    <a href="support.html">Soporte</a>
+                </nav>
                 <a
                     href="https://momotombo.dev/"
                     class="footer-credit"
                     rel="external"
+                    lang="en"
                 >
                     <span
                         >Crafted with passion by
-                        <strong>Momotombo Devs</strong></span
+                        <strong translate="no">Momotombo Devs</strong></span
                     >
                     <img
                         src="assets/isotipo.svg"
