@@ -1056,17 +1056,20 @@ p {
   font-weight: 600;
 }
 
-.back-link {
+.header-download {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--on-night-soft);
+  padding: 0 1.2rem;
+  border-radius: 999px;
+  background: var(--orange);
+  color: var(--on-orange);
   font-weight: 700;
   text-decoration: none;
 }
 
-.back-link:hover {
-  color: var(--on-night);
+.header-download:hover {
+  background: #ff9b57;
 }
 
 .has-js .reveal {
