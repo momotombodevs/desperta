@@ -48,5 +48,5 @@ The current screenshot set includes both English UI and the Spanish settings scr
 - Support email: `hello@momotombo.dev`.
 - Website: `https://desperta.momotombo.dev/`.
 - Google Play: `https://play.google.com/store/apps/details?id=dev.momotombo.desperta`.
-- Privacy policy: `https://desperta.momotombo.dev/privacy.html`.
+- Privacy policy: `https://desperta.momotombo.dev/privacy`.
 - Public Data safety declaration: no data is collected or shared. The listing also shows a commitment to the Google Play Families Policy.
