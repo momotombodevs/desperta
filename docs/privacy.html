@@ -90,9 +90,10 @@
             <p class="policy-intro">
                 Despertá funciona sin cuenta y guarda tus alarmas, tu historial
                 y tus hábitos solo en tu teléfono. Esta política explica qué
-                datos usa la app, para qué, y la única información que sale del
+                datos usa la app, para qué, y la poca información que sale del
                 dispositivo: la necesaria para procesar la suscripción
-                Despertá Plus.
+                Despertá Plus y, si activás el clima, para buscar tu ciudad
+                y su pronóstico.
             </p>
 
             <nav class="legal-toc" aria-label="Contenido">
@@ -101,6 +102,7 @@
                     <li><a href="#locales">Datos en tu teléfono</a></li>
                     <li><a href="#camara">Cámara</a></li>
                     <li><a href="#permisos">Permisos</a></li>
+                    <li><a href="#clima">Clima</a></li>
                     <li><a href="#compras">Compras y Despertá Plus</a></li>
                     <li><a href="#no-hacemos">Lo que no hacemos</a></li>
                     <li><a href="#compartir">Cuando vos compartís</a></li>
@@ -151,6 +153,11 @@
                     <li>
                         Tus preferencias de idioma, apariencia y tema de
                         trivia, y si tenés Despertá Plus activo.
+                    </li>
+                    <li>
+                        La ciudad que elegís para el clima del resumen de la
+                        mañana y el último pronóstico, que se usa hasta 12 horas
+                        para mostrarlo sin conexión.
                     </li>
                 </ul>
                 <p>
@@ -207,8 +214,9 @@
                     <li>
                         <strong>Notificaciones:</strong> para mostrar el reto,
                         el recordatorio de hora de dormir, la revisión del modo
-                        estricto y el aviso antes de que termine la prueba de
-                        Plus. Son notificaciones locales; no usamos un servicio
+                        estricto, el aviso cuando el protector cuida tu racha,
+                        el resumen de tu semana los lunes y el aviso antes de
+                        que termine la prueba de Plus. Son notificaciones locales; no usamos un servicio
                         de notificaciones remotas.
                     </li>
                     <li>
@@ -219,11 +227,55 @@
                     </li>
                     <li><strong>Cámara:</strong> ver la sección anterior.</li>
                 </ul>
-                <p>Despertá no pide acceso al micrófono, a tu ubicación, a tus contactos ni a tus fotos.</p>
+                <p>
+                    Despertá no pide acceso al micrófono, a tu ubicación, a tus
+                    contactos ni a tus fotos. Para el clima no usamos tu
+                    ubicación: vos escribís el nombre de tu ciudad.
+                </p>
+            </section>
+
+            <section id="clima">
+                <h2>5. Clima del resumen de la mañana</h2>
+                <p>
+                    Después del reto, Despertá puede mostrarte el clima de la
+                    ciudad que elegís en Ajustes. Para eso usa dos servicios
+                    públicos y les envía solo lo necesario:
+                </p>
+                <ul>
+                    <li>
+                        Al buscar tu ciudad: el nombre que escribís y el idioma
+                        de la app, a Nominatim, el buscador de OpenStreetMap
+                        (Fundación OpenStreetMap, Reino Unido).
+                    </li>
+                    <li>
+                        Para el pronóstico: las coordenadas de la ciudad
+                        elegida, redondeadas a dos decimales (alrededor de un
+                        kilómetro), no las de tu teléfono, a MET Norway, el
+                        instituto meteorológico de Noruega.
+                    </li>
+                    <li>
+                        Las dos conexiones llevan el nombre y la versión de la
+                        app, que estos servicios piden para identificar a quién
+                        los usa. Como en cualquier conexión a internet, también
+                        reciben la dirección IP.
+                    </li>
+                </ul>
+                <p>
+                    No les enviamos identificadores, alarmas ni tu historial.
+                    Cada servicio trata estos datos según sus condiciones:
+                    <a href="https://api.met.no/doc/TermsOfService" rel="external"
+                        >MET Norway</a
+                    >
+                    y
+                    <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="external"
+                        >OpenStreetMap</a
+                    >. Si desactivás el clima o el resumen en Ajustes, la app no
+                    contacta a ninguno de los dos.
+                </p>
             </section>
 
             <section id="compras">
-                <h2>5. Compras y Despertá Plus</h2>
+                <h2>6. Compras y Despertá Plus</h2>
                 <p>
                     Si comprás Despertá Plus, el pago lo procesa Apple o
                     Google. Nosotros nunca vemos tu tarjeta, tu nombre ni tu
@@ -268,7 +320,7 @@
             </section>
 
             <section id="no-hacemos">
-                <h2>6. Lo que no hacemos</h2>
+                <h2>7. Lo que no hacemos</h2>
                 <ul>
                     <li>No creamos cuentas ni pedimos tu correo o tu nombre.</li>
                     <li>No mostramos anuncios.</li>
@@ -282,7 +334,7 @@
             </section>
 
             <section id="compartir">
-                <h2>7. Cuando vos compartís</h2>
+                <h2>8. Cuando vos compartís</h2>
                 <p>
                     Si usás «Compartir mi semana» o «Compartir el registro
                     completo», la app arma un texto o archivo y abre la hoja de
@@ -295,7 +347,7 @@
             </section>
 
             <section id="retencion">
-                <h2>8. Retención y eliminación</h2>
+                <h2>9. Retención y eliminación</h2>
                 <p>
                     Los datos locales permanecen en tu teléfono hasta que los
                     borrés. Podés eliminar alarmas, pasos de la rutina o tu
@@ -315,7 +367,7 @@
             </section>
 
             <section id="derechos">
-                <h2>9. Tus derechos</h2>
+                <h2>10. Tus derechos</h2>
                 <p>
                     Según las leyes de tu país, podés tener derecho a acceder,
                     corregir, eliminar u oponerte al tratamiento de tus datos,
@@ -332,7 +384,7 @@
             </section>
 
             <section id="menores">
-                <h2>10. Menores de edad</h2>
+                <h2>11. Menores de edad</h2>
                 <p>
                     Despertá no requiere cuenta ni muestra anuncios. No
                     recopilamos a sabiendas datos personales de menores de 13
@@ -343,7 +395,7 @@
             </section>
 
             <section id="cambios">
-                <h2>11. Cambios a esta política</h2>
+                <h2>12. Cambios a esta política</h2>
                 <p>
                     Si cambia el funcionamiento de Despertá, por ejemplo si se
                     agregan cuentas, sincronización o un nuevo proveedor,
