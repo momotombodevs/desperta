@@ -57,6 +57,12 @@ it('discloses the camera and the purchase provider in the privacy policy', funct
     expect($privacyPolicy)->toContain('cámara', 'RevenueCat', 'revenuecat.com/privacy');
 });
 
+it('discloses the weather provider and what the app sends to it', function () {
+    $privacyPolicy = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/privacy.html')));
+
+    expect($privacyPolicy)->toContain('Open-Meteo', 'open-meteo.com/en/terms', 'redondeadas a dos decimales');
+});
+
 it('states the auto-renewing subscription terms App Review requires', function () {
     $terms = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/terms.html')));
 
