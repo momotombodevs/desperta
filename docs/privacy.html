@@ -238,32 +238,39 @@
                 <h2>5. Clima del resumen de la mañana</h2>
                 <p>
                     Después del reto, Despertá puede mostrarte el clima de la
-                    ciudad que elegís en Ajustes. Para eso usa Open-Meteo, un
-                    servicio de pronóstico de Suiza, y le envía solo lo
-                    necesario:
+                    ciudad que elegís en Ajustes. Para eso usa dos servicios
+                    públicos y les envía solo lo necesario:
                 </p>
                 <ul>
                     <li>
                         Al buscar tu ciudad: el nombre que escribís y el idioma
-                        de la app.
+                        de la app, a Nominatim, el buscador de OpenStreetMap
+                        (Fundación OpenStreetMap, Reino Unido).
                     </li>
                     <li>
                         Para el pronóstico: las coordenadas de la ciudad
                         elegida, redondeadas a dos decimales (alrededor de un
-                        kilómetro), no las de tu teléfono.
+                        kilómetro), no las de tu teléfono, a MET Norway, el
+                        instituto meteorológico de Noruega.
                     </li>
                     <li>
-                        Como en cualquier conexión a internet, Open-Meteo recibe
-                        la dirección IP.
+                        Las dos conexiones llevan el nombre y la versión de la
+                        app, que estos servicios piden para identificar a quién
+                        los usa. Como en cualquier conexión a internet, también
+                        reciben la dirección IP.
                     </li>
                 </ul>
                 <p>
-                    No le enviamos identificadores, alarmas ni tu historial.
-                    Open-Meteo trata estos datos según sus
-                    <a href="https://open-meteo.com/en/terms#privacy" rel="external"
-                        >condiciones y política de privacidad</a
+                    No les enviamos identificadores, alarmas ni tu historial.
+                    Cada servicio trata estos datos según sus condiciones:
+                    <a href="https://api.met.no/doc/TermsOfService" rel="external"
+                        >MET Norway</a
+                    >
+                    y
+                    <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="external"
+                        >OpenStreetMap</a
                     >. Si desactivás el clima o el resumen en Ajustes, la app no
-                    contacta a Open-Meteo.
+                    contacta a ninguno de los dos.
                 </p>
             </section>
 
