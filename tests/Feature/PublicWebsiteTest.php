@@ -65,6 +65,14 @@ it('discloses the weather provider and what the app sends to it', function () {
         ->not->toContain('Open-Meteo');
 });
 
+it('discloses the usage statistics provider and how to turn them off', function () {
+    $privacyPolicy = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/privacy.html')));
+
+    expect($privacyPolicy)
+        ->toContain('Expo Observe', '650 Industries', 'expo.dev/privacy', 'Compartir uso anónimo')
+        ->not->toContain('No usamos analítica');
+});
+
 it('states the auto-renewing subscription terms App Review requires', function () {
     $terms = preg_replace('/\s+/', ' ', file_get_contents(base_path('docs/terms.html')));
 
